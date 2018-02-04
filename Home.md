@@ -1,1 +1,1 @@
-Welcome to the easydoc wiki!
+<https://easydoc.089858.com>
